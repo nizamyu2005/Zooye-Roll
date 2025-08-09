@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    overflow-x: hidden;
+    color: #FBF3D5;
+    background-color: #D6A99D;
+    font-family: "DynaPuff", system-ui;
+}
+h1{
+    font-size: 5rem;
+}
+h2{
+    font-size: 3rem;
+    margin-bottom: 2rem;
+}
+p{
+    font-size: 1.5rem;
+}
+img{
+    height: auto;
+    width: 100%;
+    display: block;
+}
+a{
+    color: #FBF3D5;
+    text-decoration: none;
+}
+button{
+    background-color: #D6DAC8;
+    padding: 1rem;
+    border: none;
+    border-radius: 1rem;
+    font-family: "DynaPuff", system-ui;
+    color: #FBF3D5;
+    cursor: pointer;
+    margin-top: 1.5rem;
+    font-size: 1.5rem;
+    transition: background-color .4s, color .4s;
+}
+button:hover{
+    background-color: #9CAFAA;
+    color: #D6DAC8;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    row-gap: .5rem;
+}
+.dice_images{
+    display: flex;
+    column-gap: 1.5rem;
+}
+.dice_images div{
+    text-align: center;
+}
+.footer{
+    margin-top: 3rem;
+}
+/* ========== BREAK-POINTS ========== */
+@media screen and (max-width: 620px){
+    h1{
+        font-size: 3rem;
+    }
+    h2{
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+    .dice_images{
+        flex-direction: column;
+    }
+    .image1,
+    .image2{
+        width: 200px;
+    }
+    button,p{
+        font-size: 1.2rem;
+    }
+    button{
+        margin-top: 1rem;
+    }
+    .footer{
+        margin-top: 1rem;
+    }
+}
